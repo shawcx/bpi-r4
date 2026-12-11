@@ -330,9 +330,9 @@ config UBOOT_RELEASE
 	string "u-boot release"
 	help
 	  A frank-w/u-boot release tag for the base image, bl2 and fip.
-	  Empty takes the 2026.07 CI build of 2026-08-12 (build.sh): the
+	  Empty takes the 2026.10 CI build of 2026-12-06 (build.sh). The
 	  2026.10 build of 2026-11-14 doesn't boot (no serial clock, a
-	  reset loop) until it has upstream's clock fix.
+	  reset loop); builds from 2026-11-19 have the clock fix.
 	  Needs 2026.07 or newer: uEnv.txt's console line is written for
 	  its env, and the 4E's FIT config is known from then on.
 
